@@ -10,7 +10,7 @@ Start here
 
 **[Why I do this](why-i-do-this.md)** — two lessons from 9/11 that explain my entire career: the failure to imagine, and the first-day decision. Plus why spotting a problem is the easy part, and the full chain (spot it, build it, get it approved, roll it out) is the job.
 
-**[How I solve problems](principles.md)** — the principles I run on, from working backwards from success to "can does not mean should.
+**[How I solve problems](principles.md)** — the principles I run on, from working backwards from success to "can does not mean should."
 
 Field notes (coming) — real problems, written up honestly: what I didn't know, the principles I leaned on, the moves I made, what happened, and what I'd do differently.
 
