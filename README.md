@@ -7,6 +7,7 @@ I help organizations turn AI and technology investments into adoption and result
 This page is not my resume. My resume lists what happened. This is about how it happened: how I attack problems I've never solved before, in a field where the capability, the legislation, and the problem itself change faster than any playbook can keep up with. This is not Microsoft Word. This is the wild west. Walking in knowing everything is not an option anymore, so the skill that matters is knowing how to solve the new problem.
 
 Start here
+
 Why I do this — two lessons from 9/11 that explain my entire career: the failure to imagine, and the first-day decision. Plus why spotting a problem is the easy part, and the full chain (spot it, build it, get it approved, roll it out) is the job.
 
 How I solve problems — the twelve principles I run on, from working backwards from success to "can does not mean should."
