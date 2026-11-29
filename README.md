@@ -12,7 +12,7 @@ Start here
 
 **[How I solve problems](principles.md)** — the principles I run on, from working backwards from success to "can does not mean should."
 
-Field notes (coming) — real problems, written up honestly: what I didn't know, the principles I leaned on, the moves I made, what happened, and what I'd do differently.
+**[Field notes](https://github.com/megandburdett0/field-notes)** — real problems, written up honestly: what I didn't know, the principles I leaned on, the moves I made, what happened, and what I'd do differently.
 
 Playbooks I built when none existed (coming) — an AI governance framework aligned to the NIST AI RMF, an AI vendor assessment checklist, and how I think about recurring quality checks on AI knowledge systems.
 
