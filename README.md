@@ -17,6 +17,7 @@ Field notes (coming) — real problems, written up honestly: what I didn't know,
 Playbooks I built when none existed (coming) — an AI governance framework aligned to the NIST AI RMF, an AI vendor assessment checklist, and how I think about recurring quality checks on AI knowledge systems.
 
 The short version of the proof
+
 I built an AI adoption network that took 500+ HR professionals to full adoption, backed by a 100-person ambassador team. I authored an AI governance framework in a regulated environment. I own business-side product decisions for AI enhancements that are live in production: requirements, acceptance criteria, and go/no-go release calls. I write the guardrails as carefully as I build the things they guard.
 
 How I learn
