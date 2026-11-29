@@ -14,7 +14,7 @@ Start here
 
 **[Field notes](https://github.com/megandburdett0/field-notes)** — real problems, written up honestly: what I didn't know, the principles I leaned on, the moves I made, what happened, and what I'd do differently.
 
-Playbooks I built when none existed (coming) — an AI governance framework aligned to the NIST AI RMF, an AI vendor assessment checklist, and how I think about recurring quality checks on AI knowledge systems.
+**[Playbooks I built when none existed](https://github.com/megandburdett0/playbooks-i-built)** — an AI governance framework aligned to the NIST AI RMF, an AI vendor assessment checklist, and how I structure adoption so it actually changes behavior.
 
 The short version of the proof
 
